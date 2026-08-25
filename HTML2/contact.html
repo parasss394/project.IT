@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="hello.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url(image/tranformes.png);
+        }
+        .content {
+        color r;
+        font-size: 100px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight: bold;
+        text-align: center;
+        text-shadow: 2px 2px black;
+        border-left: 5px solid black;
+        border-bottom: 5px solid;
+        transform: 2s;
+        }
+        .button {
+            background-color: aqua;
+            border-radius: 30px;
+        }
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .sub-content-A {
+            flex: 1;
+            min-width: 40%;
+            padding: 60px;
+            border: 4px solid black;
+            background-color: blue;
+        }
+        .sub-content-B {
+            flex: 1;
+            min-width: 40%;
+            padding: 60px;
+            border: 4px solid black;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+  <div class="content">
+    <marquee scrollamount="50">
+        SPIDERMAN
+    </marquee>
+  </div>
+
+  <!-- <div style="padding: 10px;">
+      <button class="button">Ini tombol</button>
+  </div> -->
+   <div class="main-content">
+    <div class="sub-content-A">content A</div>
+    <div class="sub-content-B">content B</div>
+    <div class="sub-content-A">content A</div>
+    <div class="sub-content-B">content B</div>
+    <div class="sub-content-B">content B</div>
+  </div>
+</body>
+</html>
