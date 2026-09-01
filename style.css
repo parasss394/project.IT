@@ -1,5 +1,10 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
 section {
-    height: 30vh;
+    height: 50vh;
 }
 
 .nama{
@@ -15,6 +20,7 @@ section {
     border-bottom: 10px solid green;
     width: 100%;
     position: fixed;
+
 }
 .nav-link{
     display:flex;
@@ -138,11 +144,98 @@ section {
     width: 100%; height: 100%; object-fit: cover;
 }
 .background{
-    min-height: 130vh;
+    min-height: 150vh;
     background-color: rgb(239, 232, 232);
 }
 .tentangsaya {
     color: green;
     font-size: x-large;
 }
+.text-pendidikan {
+    font-size: large;
+    font-weight: bold;
+    color: green;
+    padding-top: 70px;
+    margin-top: 0;
+}
 
+
+.logo3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-left: 16%;
+    margin-right: 16%;
+    padding: 50px;
+    flex-direction: row;
+    text-decoration: none;
+  
+}
+.background2 {
+    background-color: beige;
+    min-height: 80vh;
+}
+.text-porto {
+font-size: large;
+    font-weight: bold;
+    color: green;
+    padding-top: 90px;
+    margin-top: 0;
+}
+.text-kontak {
+    font-size: large;
+        font-weight: bold;
+        color: green;
+        padding-top: 70px;
+        margin-top: 0;
+}
+.background3 {
+    background-color:white;
+        /* min-height: 80vh; */
+}
+
+.kontak {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 5.5px;
+    flex-direction: row;
+    
+}
+.kontak-link:hover {
+    background-color: green;
+}
+
+.kontak-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: center;
+    border: 1px solid black;
+    border-radius: 100%;
+    width: 45px;
+    height: 45px;
+}
+
+.kontak-link-a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: center;
+    border: 1px solid black;
+    border-radius: 100%;
+    width: 45px;
+    height: 45px;
+}
+.footer {
+    padding-top: 5px;
+    background-color: grey;
+    padding: 30px;
+    text-align: center;
+}
+
+
+.content-footer {
+}
