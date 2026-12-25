@@ -1,226 +1,147 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Farras Al Abiy</title>
+    <meta name="description" content="Portofolio Farras Al Abiy, siswa SMK IDN Boarding School Solo yang belajar web development.">
+    <meta name="theme-color" content="#1233d6">
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/x-icon" href="images/logosaya.png">
 </head>
 
 <body>
-    <nav class="nav">
-        <div>
-            <h1 class="nama">FARRAS AL ABIY</h1>
-        </div>
-        <div class="nav-link">
-            <a href="#Beranda">Beranda</a>
-            <a href="#Tentangsaya">Tentangsaya</a>
-            <a href="#Portofolio">Portofolio</a>
+    <a class="lewati" href="#Tentangsaya">Langsung ke isi</a>
+
+    <!-- Partikel 3D di latar. Digambar oleh script.js -->
+    <canvas id="partikel" aria-hidden="true"></canvas>
+
+    <!-- ========== NAVIGASI ========== -->
+    <header class="nav">
+        <a href="#Beranda" class="logo" aria-label="Farras Al Abiy, kembali ke atas">
+            <svg viewBox="0 0 200 113" aria-hidden="true"><path id="logo-af" d="M115.5,84.5 110.1,112.5 136.9,112.6 142.3,84.6ZM81.5,84.5 77.6,103.8 76.3,112.6 102.7,112.7 103.2,112.3 108.4,84.8 107.9,84.4ZM0.1,112.5 25.2,112.6 26.9,106.6 28.8,102.5 42.4,86.3 47.5,83.1 52.2,80.9 59.9,78.9 65.6,78.3 176.1,78.3 181.0,49.6 69.5,49.4 58.1,50.7 47.1,53.8 37.9,58.0 28.8,63.7 21.6,69.8 15.1,77.0 9.2,85.6 5.0,93.8 1.7,103.5ZM123.4,43.0 123.8,43.4 150.0,43.3 150.5,42.4 153.3,27.4 153.9,26.7 195.5,26.5 196.1,25.0 199.9,0.4 199.4,0.0 131.7,0.1 130.7,3.9ZM124.4,0.4 123.7,0.0 80.1,0.2 37.7,50.4 37.4,51.4 47.9,47.1 58.5,44.5 66.9,43.5 78.4,43.3 91.7,27.6 92.2,28.5 89.4,42.1 89.8,43.4 116.2,43.2Z"/></svg>
+        </a>
+        <button class="tombol-menu" id="tombol-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav id="menu" class="menu" aria-label="Menu utama">
+            <a href="#Tentangsaya">Tentang saya</a>
+            <a href="#Prestasi">Prestasi</a>
+            <a href="#Project">Project</a>
             <a href="#Pendidikan">Pendidikan</a>
             <a href="#Kontak">Kontak</a>
-        </div>
-    </nav>
-    <!-- <div class="content-b">
-        content b
-    </div> -->
-    <section class="perkenalan" id="Beranda">
-        <div>
-            <span style="font-size: x-large; color: green;">Halo semua 👋,Saya</span>
-            <h1>Farras Al Abiy</h1>
-            <p style="font-size: large; color: grey;">Pelajar • Web Developer • Pecinta Teknologi
-                <a href="https://www.idn.sch.id">. IDN Boarding School Solo </a>
-            </p>
-            <div style="color: grey; padding-bottom: 20px;">
-                Saya adalah siswa SMK IDN Boarding School Solo yang memiliki ketertarikan pada dunia teknologi,
-                khususnya dalam bidang web development dan pemrograman.
+        </nav>
+    </header>
+
+    <main>
+        <!-- ========== BERANDA ========== -->
+        <section class="beranda" id="Beranda" data-bentuk="bintang">
+            <h1>Farras<br>Al Abiy</h1>
+            <img class="foto" src="images/farras.webp" width="815" height="962"
+                alt="Farras memakai jas hijau dan peci, memegang piala dan piagam penghargaan">
+            <div class="sapa">
+                <p>Siswa <a href="https://www.idn.sch.id">SMK IDN Boarding School Solo</a> yang belajar web development dan pemrograman.</p>
+                <a class="tombol" href="#Kontak">Hubungi saya</a>
             </div>
-            <!-- <button class="misal" type="contact">Hubungi saya</button> -->
-        </div>
-        <div class="photo">
-            <img src="images/FARRAS.jpg" alt="foto farras" width="300px" height="auto">
-        </div>
-    </section>
-
-
-    <section style="padding-top: 15rem; padding-bottom: 10rem;">
-        <div class="section2" id="Tentangsaya">
-            <div style="max-width: 50%;">
-                <div class="tentangsaya">
-                    TENTANG SAYA
-                </div>
-                <span style="color: black; font-size: x-large; font-weight: bold;">Pengembangan diri</span>
-                <p style="text-align: justify; color: grey;">Selama belajar di sekolah, saya harus terus mengembangkan
-                    kemampuan dalam bidang software developer saya melalui pembelajaran, dan terus membuat project. Saya
-                    percaya bahwa kemampuan tidak hanya dibangun dari teori, tetapi juga dari praktek, melakukan
-                    kesalahan, dan terus memperbaikinya.</p>
-            </div>
-            <div style="max-width: 50%;">
-                <H2>Spesialisasi & *Tech Stack* Inti</H2>
-                <div style="text-align: justify; color:grey;">
-                    Sebagai pelajar di bidang sotware developer, fokus saya saat ini adalah mempelajari dan
-                    mengembangkan kemampuan dalam Web Development.
-
-                    Keahlian yang sedang saya pelajari sekarang:
-                </div>
-                <div style="color: grey;">Frontend: HTML, CSS, JavaScript</div>
-                <div style="color: grey;">Programming: Dasar pemrograman dan logika pemrograman</div>
-                <div style="color: grey;">Tools:Visual Studio Code</div>
-                <div style="color: grey;">Design: Dasar UI/UX dan desain tampilan website</div>
-            </div>
-        </div>
-
-        <div style="padding-bottom: 90px;">
-            <div class="section2">
-                <div>
-                    <div style="color: black; font-size: x-large; padding-top: 20px; font-weight: bold;">Mari terkoneksi
-                    </div>
-                    <p style="text-align: justify; color: grey;">Saya terbuka untuk berkontribusi, berkolaborasi, dan
-                        mendapatkan pengalaman baru dalam dunia teknologi. Jika ingin mengenal saya lebih jauh atau
-                        berdiskusi mengenai project, silakan hubungi saya melalui media sosial yang tersedia.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-        <section class="background" id="Portofolio">
-            <section class="porto">
-                <div class="container">
-                    <div style="color: green; font-weight: bold;" align="center" class="text-porto">Portofolio</div>
-                    <h1 style="
-            font-weight:bold;
-            font-size:xx-large;
-            display: flex;
-            justify-content: center;">
-                        PRESTASI
-                    </h1>
-                    <div style=" display: flex; justify-content: center;">Berikut beberapa lomba yang pernah saya ikuti
-                    </div>
-                </div>
-
-                <div class="project">
-                    <div>
-                        <figure>
-                            <div>
-                                <img src="images/farrasragemawa.png" alt="" width="500px" height="auto">
-                            </div>
-                            <a href="https://alfurqanpaser.com/">Ponpes Alfurqan</a>
-                            <h1 style="color: green;">Lomba RAGEMAWA (Ramadhan gembira bersama siswa) 2026</h1>
-                            <div>
-
-                            </div>
-                        </figure>
-                    </div>
-                    <div>
-                        <figure>
-                            <div>
-                                <img src="images/FARRASBARU.png" alt="" width="500px" height="auto">
-                            </div>
-                            <a href="https://alfurqanpaser.com/">Ponpes Al furqan</a>
-                            <h1 style="color: green;">Lomba Tahfidzul Quran 10juz Dalam rangka MTQ 2025</h1>
-
-                        </figure>
-                    </div>
-                </div>
-
-            </section>
         </section>
-        <section class="background2" id="Pendidikan">
 
-            <div class="asik">
-                <p style="color: green; font-weight: bold;" align="center" class="text-pendidikan">Pendidikan</p>
-                <h1 style="
-            font-weight:bold;
-            font-size:xx-large;
-            display: flex;
-            justify-content: center;">
-                    RIWAYAT PENDIDIKAN
-                </h1>
-                <div style="display: flex; justify-content: center;">Berikut beberapa</div>
+        <!-- ========== TENTANG SAYA ========== -->
+        <section class="tentang" id="Tentangsaya" data-bentuk="kode">
+            <div class="kolom">
+                <h2>Belajar dari praktik, salah, lalu memperbaiki</h2>
+                <p class="besar">Di sekolah saya terus mengembangkan kemampuan sebagai software developer dengan membuat project. Saya percaya kemampuan tidak hanya dibangun dari teori, tetapi juga dari praktik, melakukan kesalahan, dan terus memperbaikinya.</p>
+                <h3>Yang sedang saya pelajari</h3>
+                <dl class="keahlian">
+                    <div><dt>Frontend</dt><dd>HTML, CSS, JavaScript</dd></div>
+                    <div><dt>Pemrograman</dt><dd>Dasar dan logika pemrograman</dd></div>
+                    <div><dt>Desain</dt><dd>Dasar UI/UX dan tampilan website</dd></div>
+                    <div><dt>Alat kerja</dt><dd>Visual Studio Code</dd></div>
+                </dl>
             </div>
-            <figure class="logo3 ">
-                <div>
-                    <a href="sdtq anak sholih.png"></a>
-                    <img src="/images/sdtq anak sholih.png" alt="" width="200px" height="200px">
-                </div>
-                <div>
-                    <a href="pondokalfurqan.png"></a>
-                    <img src="images/pondokalfurqan.png" alt="" width="200px" height="200px">
-                </div>
-                <div>
-                    <a href="images/IDN.png"></a>
-                    <img src="images/IDN.png" alt="" width="200px" height="200px">
-                </div>
-            </figure>
-
         </section>
-        <section class="background3" id="Kontak">
-            <div class="pret">
-                <p style="color: green; font-weight: bold;" align="center" class="text-kontak">kontak</p>
-                <h1 style="
-        font-weight:bold;
-            font-size:xx-large;
-            display: flex;
-            justify-content: center;">
-                    HUBUNGI SAYA
-                </h1>
+
+        <!-- ========== PRESTASI ========== -->
+        <section class="prestasi" id="Prestasi" data-bentuk="piala">
+            <h2>Prestasi tahfidz</h2>
+
+            <article class="lomba">
+                <div class="poster">
+                    <img src="images/ragemawa-2026.webp" width="976" height="1192" loading="lazy" alt="Poster ucapan Juara 3 Lomba Tahfidz Juz 30 untuk Farras Al Abiy">
+                </div>
+                <div class="rincian">
+                    <p class="juara">Juara 3</p>
+                    <h3>Lomba Tahfidz Juz 30</h3>
+                    <p>RAGEMAWA (Ramadhan Gembira Bersama Siswa) 2026, diselenggarakan oleh MAN Paser.</p>
+                    <p class="tingkat">Tingkat Kabupaten Paser<br>10&ndash;13 Februari 2026</p>
+                </div>
+            </article>
+
+            <article class="lomba balik">
+                <div class="poster">
+                    <img src="images/mtq-2025.webp" width="976" height="1166" loading="lazy" alt="Poster ucapan juara 3 Lomba Tahfidzul Qur'an 10 Juz untuk Farras Al Abiy">
+                </div>
+                <div class="rincian">
+                    <p class="juara">Juara 3</p>
+                    <h3>Lomba Tahfidzul Qur'an 10 Juz</h3>
+                    <p>Musabaqah Tilawatil Qur'an (MTQ) 2025, saat saya kelas IX Program Tahfidz di <a href="https://alfurqanpaser.com/">MTs Al-Furqan</a>.</p>
+                    <p class="tingkat">Tingkat Kecamatan<br>28 Oktober 2025</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- ========== PROJECT ==========
+             Untuk menambah project baru, salin satu <article class="project"> lalu ganti isinya. -->
+        <section class="daftar-project" id="Project" data-bentuk="logo">
+            <article class="project">
+                <h2>Website portofolio ini</h2>
+                <p class="besar">Dibuat dengan HTML, CSS, dan JavaScript tanpa framework. Titik-titik di latar adalah partikel 3D yang bisa berubah bentuk. Coba pilih salah satu.</p>
+                <div class="pilihan" role="group" aria-label="Ubah bentuk partikel">
+                    <button data-pilih="logo" aria-pressed="true">Logo AF</button>
+                    <button data-pilih="bintang" aria-pressed="false">Bintang</button>
+                    <button data-pilih="kode" aria-pressed="false">Kode</button>
+                    <button data-pilih="piala" aria-pressed="false">Piala</button>
+                </div>
+                <a class="tautan" href="https://github.com/parasss394/project.IT">Lihat kodenya di GitHub</a>
+            </article>
+        </section>
+
+        <!-- ========== PENDIDIKAN ========== -->
+        <section class="pendidikan" id="Pendidikan" data-bentuk="bintang">
+            <h2>Riwayat pendidikan</h2>
+            <ol class="jalur">
+                <li>
+                    <img src="images/sdtq-anak-sholih.webp" width="300" height="300" loading="lazy" alt="">
+                    <div><h3>SDTQ Anak Sholih</h3><p>Paser, Kalimantan Timur</p></div>
+                </li>
+                <li>
+                    <img src="images/pondok-alfurqan.webp" width="300" height="300" loading="lazy" alt="">
+                    <div><h3>MTs Al-Furqan</h3><p>Program Tahfidz, Pondok Pesantren Al-Furqan Paser</p></div>
+                </li>
+                <li class="sekarang">
+                    <img src="images/idn.webp" width="300" height="300" loading="lazy" alt="">
+                    <div><h3>SMK IDN Boarding School Solo</h3><p>Sekolah saya sekarang</p></div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- ========== KONTAK ========== -->
+        <section class="kontak" id="Kontak" data-bentuk="logo">
+            <div>
+                <h2>Mari terkoneksi</h2>
+                <p class="besar">Saya terbuka untuk berkolaborasi dan mencari pengalaman baru di dunia teknologi.</p>
             </div>
-            <div class="kontak">
-                    <div class="kontak-link">
-                        <a href="https://www.instagram.com/alaby.05/?hl=en" class="kontak-link-a">
-                            <img src="images/instagram.png" alt="IG" width="30px" height="30px">
-                        </a>
-                    </div>
-                    <div class="kontak-link">
-                        <a href="https://github.com/parasss394/project.IT/" class="kontak-link-a">
-                            <img src="images/kucing.png" alt="IG" width="30px" height="30px">
-                        </a>
-                    </div>
-                    <div class="kontak-link">
-                        <a href="mailto:example@email.com" class="kontak-link-a">
-                            <img src="images/linkedin.png" alt="IG" width="30px" height="30px">
-                        </a>
-                    </div>
-                    <div class="kontak-link">
-                        <a href="https://www.youtube.com/@alaby.05" class="kontak-link-a">
-                            <img src="images/youtube.png" alt="YouTube" width="30px" height="30px">
-                        </a>
-                    </div>
-            </div>
+            <ul>
+                <li><a href="mailto:parasss394@gmail.com"><span>Email</span><b>parasss394@gmail.com</b></a></li>
+                <li><a href="https://www.instagram.com/alaby.05/"><span>Instagram</span><b>@alaby.05</b></a></li>
+                <li><a href="https://www.youtube.com/@alaby.05"><span>YouTube</span><b>@alaby.05</b></a></li>
+                <li><a href="https://github.com/parasss394"><span>GitHub</span><b>parasss394</b></a></li>
+            </ul>
         </section>
     </main>
-    <footer class="site-footer">
-            <div class="footer-top container">
-                <div class="footer-col">
-                    <h2 class="footer-name">Farras al abiy</h2>
-                    <h3 class="footer-sub">Hubungi Saya</h3>
-                    <p class="footer-text">parasss394@gmail.com</p>
-                    <p class="footer-text">Tanah grogot</p>
-                </div>
 
-                <div class="footer-col">
-                    <h3 class="footer-heading">Kategori Tulisan</h3>
-                    <a href="#" class="footer-link">Programming</a>
-                    <a href="#" class="footer-link">Teknologi</a>
-                    <a href="#" class="footer-link">Gaya Hidup</a>
-                </div>
+    <footer>
+        <p>Dibuat oleh Farras Al Abiy</p>
+        <a href="#Beranda">Kembali ke atas</a>
+    </footer>
 
-                <div class="footer-col">
-                    <h3 class="footer-heading">Tautan</h3>
-                    <a href="#Beranda" class="footer-link">Beranda</a>
-                    <a href="#Tentangsaya" class="footer-link">TentangSaya</a>
-                    <a href="#Portofolio" class="footer-link">Portfolio</a>
-                    <a href="#Pendidikan" class="footer-link">Pendidikan</a>
-                    <a href="#Kontak" class="footer-link">Kontak</a>
-                </div>
-            </div>
-
-            <hr class="footer-divider">
-            <p class="footer-credit">
-                Dibuat oleh <span class="credit-name">Farras al abiy</span>, menggunakan <span
-                    class="credit-tech">HTML &amp; CSS</span>.
-            </p>
-        </footer>
-</body> 
+    <script src="script.js"></script>
+</body>
 </html>
